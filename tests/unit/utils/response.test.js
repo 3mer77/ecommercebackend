@@ -70,7 +70,7 @@ describe('ResponseHandler Utility', () => {
     test('badRequest() should return 400 with errors', () => {
         const errors = [{ field: 'email', message: 'Invalid email' }];
 
-        ResponseHandler.badRequest(mockRes, 'Validation failed', errors);
+        ResponseHandler.badRequest(mockRes, 'Validation failed', errors); 
 
         expect(mockRes.status).toHaveBeenCalledWith(400);
         const response = mockRes.json.mock.calls[0][0];
